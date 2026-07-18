@@ -1,0 +1,116 @@
+# Hayagriva bibliography for the Hermes Agent book.
+# Only sources believed to genuinely exist are listed.
+
+hermes-docs:
+  type: web
+  title: Hermes Agent Documentation
+  author: Nous Research
+  date: 2026
+  url: https://hermes-agent.nousresearch.com/docs/
+
+hermes-github:
+  type: repository
+  title: "hermes-agent: The agent that grows with you"
+  author: Nous Research
+  date: 2026
+  url: https://github.com/NousResearch/hermes-agent
+
+hermes-memory-providers:
+  type: web
+  title: Memory Providers
+  author: Nous Research
+  parent:
+    type: web
+    title: Hermes Agent Documentation
+  date: 2026
+  url: https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers
+
+hermes-providers:
+  type: web
+  title: AI Providers
+  author: Nous Research
+  parent:
+    type: web
+    title: Hermes Agent Documentation
+  date: 2026
+  url: https://hermes-agent.nousresearch.com/docs/integrations/providers
+
+agentskills:
+  type: web
+  title: "agentskills.io: An Open Standard for Portable Agent Skills"
+  date: 2026
+  url: https://agentskills.io
+
+nous-research:
+  type: web
+  title: Nous Research
+  author: Nous Research
+  date: 2026
+  url: https://nousresearch.com
+
+atropos:
+  type: repository
+  title: "Atropos: An LLM Reinforcement Learning Framework"
+  author: Nous Research
+  date: 2025
+  url: https://github.com/NousResearch/atropos
+
+honcho:
+  type: web
+  title: "Honcho: Personalization Infrastructure for LLM Applications"
+  author: Plastic Labs
+  date: 2025
+  url: https://honcho.dev
+
+mcp:
+  type: web
+  title: Model Context Protocol Specification
+  author: Anthropic
+  date: 2024
+  url: https://modelcontextprotocol.io
+
+sqlite-fts5:
+  type: web
+  title: "SQLite FTS5 Extension"
+  author: SQLite Consortium
+  url: https://www.sqlite.org/fts5.html
+
+react:
+  type: article
+  title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+  author: [Yao, Shunyu, Zhao, Jeffrey, Yu, Dian, Du, Nan, Shafran, Izhak, Narasimhan, Karthik, Cao, Yuan]
+  date: 2023
+  parent:
+    type: conference
+    title: International Conference on Learning Representations (ICLR)
+  url: https://arxiv.org/abs/2210.03629
+
+toolformer:
+  type: article
+  title: "Toolformer: Language Models Can Teach Themselves to Use Tools"
+  author: [Schick, Timo, Dwivedi-Yu, Jane, Dessì, Roberto, Raileanu, Roberta, Lomeli, Maria, Zettlemoyer, Luke, Cancedda, Nicola, Scialom, Thomas]
+  date: 2023
+  parent:
+    type: conference
+    title: Advances in Neural Information Processing Systems (NeurIPS)
+  url: https://arxiv.org/abs/2302.04761
+
+reflexion:
+  type: article
+  title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
+  author: [Shinn, Noah, Cassano, Federico, Berman, Edward, Gopinath, Ashwin, Narasimhan, Karthik, Yao, Shunyu]
+  date: 2023
+  parent:
+    type: conference
+    title: Advances in Neural Information Processing Systems (NeurIPS)
+  url: https://arxiv.org/abs/2303.11366
+
+generative-agents:
+  type: article
+  title: "Generative Agents: Interactive Simulacra of Human Behavior"
+  author: [Park, Joon Sung, O'Brien, Joseph C., Cai, Carrie J., Morris, Meredith Ringel, Liang, Percy, Bernstein, Michael S.]
+  date: 2023
+  parent:
+    type: conference
+    title: ACM Symposium on User Interface Software and Technology (UIST)
+  url: https://arxiv.org/abs/2304.03442
