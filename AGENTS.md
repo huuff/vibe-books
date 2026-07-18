@@ -1,11 +1,13 @@
 # vibe-books
 
 Typst books written with the `bookwriter` skill, one source tree per
-`books/<slug>/` (main.typ, lib.typ, chapters/, references.yml). Compiled
-PDFs are build artifacts: gitignored, never committed.
+`books/<slug>/` (main.typ, lib.typ, chapters/, references.yml). Rendered
+PDFs live in `pdf/<slug>.pdf` and are committed (for now) — re-run `render`
+and commit the PDF whenever a book's source changes. Stray PDFs inside
+`books/` itself stay gitignored.
 
 - New book: run `/bookwriter <topic>` — it writes into `books/<slug>/`.
-- Render all books in place: `render` (inside the devenv shell).
+- Render all books into `pdf/`: `render` (inside the devenv shell).
 - Render reproducibly: `nix build` → `result/<slug>.pdf` for every book.
 - A book compiles standalone with `typst compile --root books/<slug> books/<slug>/main.typ`.
 

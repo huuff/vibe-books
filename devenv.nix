@@ -17,7 +17,10 @@
     detect-private-keys.enable = true;
 
     # --- hygiene ---
-    check-added-large-files.enable = true;
+    check-added-large-files = {
+      enable = true;
+      args = [ "--maxkb=10240" ]; # rendered book PDFs in pdf/ run to a few MB
+    };
     check-merge-conflicts.enable = true;
     end-of-file-fixer.enable = true;
     trim-trailing-whitespace.enable = true;
@@ -38,18 +41,19 @@
     commitizen.enable = true;
   };
 
-  # Compile every book in place, like the bookwriter skill does. Uses the
+  # Compile every book into pdf/, which is committed (for now). Uses the
   # shell's typst, which downloads any @preview imports on first use; the
   # offline `nix build` needs those listed in nix/package.nix instead.
   scripts.render = {
-    description = "Compile every books/<slug>/main.typ to books/<slug>/<slug>.pdf";
+    description = "Compile every books/<slug>/main.typ to pdf/<slug>.pdf";
     package = pkgs.nushell;
     exec = ''
+      mkdir pdf
       for main in (glob books/*/main.typ) {
         let dir = $main | path dirname
         let slug = $dir | path basename
         print $"rendering ($slug)"
-        typst compile --root $dir $main $"($dir)/($slug).pdf"
+        typst compile --root $dir $main $"pdf/($slug).pdf"
       }
     '';
   };

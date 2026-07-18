@@ -1,18 +1,19 @@
 # vibe-books
 
 A collection of books written with Claude Code's `bookwriter` skill. Each
-book is a Typst source tree under `books/<slug>/`; PDFs are rendered, not
-committed.
+book is a Typst source tree under `books/<slug>/`; rendered PDFs are
+committed under `pdf/`.
 
 ## Rendering
+
+Enter the dev shell (`devenv shell` or `direnv allow`) and run `render`,
+which compiles every book into `pdf/<slug>.pdf`. Or reproducibly, without
+the shell:
 
 ```sh
 nix build github:CHANGEME/vibe-books   # or `nix build` in a checkout
 ls result/                             # one <slug>.pdf per book
 ```
-
-For iterating locally, enter the dev shell (`devenv shell` or `direnv allow`)
-and run `render`, which compiles every book in place.
 
 ## Writing
 
